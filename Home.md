@@ -20,7 +20,7 @@ The Problem and things to consider:
 2. Detect and connect automatically and remains connected or connect and check , and query data for a period of time. 
 3. Only connect to the bottle which has not been connected longer than a certain minutes. 
 
-    AutoPhoto = (Button) findViewById(R.id.autobutton);
+        AutoPhoto = (Button) findViewById(R.id.autobutton);
         AutoPhoto.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View v) {
